@@ -5,9 +5,7 @@ import java.time.LocalTime;
 import java.util.UUID;
 
 public class Card {
-    UUID id;
-    String uid; //estoy dudoso
+    UUID employeeId;
+    String code; //estoy dudoso
     boolean active;
-    LocalDate asignDate;
-
 }
