@@ -6,6 +6,6 @@ import java.util.UUID;
 
 public class Card {
     UUID employeeId;
-    String code; //estoy dudoso
+    String code;
     boolean active;
 }
