@@ -4,8 +4,6 @@ import java.time.LocalDate;
 import java.time.LocalDateTime;
 import java.util.UUID;
 
-public class TimeTracking {
-    UUID id;
-    LocalDateTime timestamp;
-    TypeTimeTracking type;
+public record TimeTracking(UUID id, UUID employeeId, LocalDateTime timestamp, TypeTimeTracking type, Origin origin) {
+
 }
