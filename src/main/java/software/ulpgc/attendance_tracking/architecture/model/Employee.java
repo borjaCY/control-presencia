@@ -1,4 +1,4 @@
-package org.example;
+package software.ulpgc.attendance_tracking.architecture.model;
 
 import java.util.UUID;
 

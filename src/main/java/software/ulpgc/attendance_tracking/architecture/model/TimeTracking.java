@@ -1,6 +1,5 @@
-package org.example;
+package software.ulpgc.attendance_tracking.architecture.model;
 
-import java.time.LocalDate;
 import java.time.LocalDateTime;
 import java.util.UUID;
 
